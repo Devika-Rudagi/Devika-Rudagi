@@ -1,6 +1,6 @@
 # Hi, I am Devika 
 
-Backend Software engineer (.NET) and  AI builder
+Backend engineer and  AI builder
 
 - **Education:** MS Computer Science, San Francisco Bay University, May 2027 (4.0 GPA)
 - **Background:** Backend engineer (5 years) and AI Engineer pursuing Masters in Computer Science
