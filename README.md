@@ -12,16 +12,17 @@ Backend engineer and  AI builder
 
 ##  Stack at a glance
 
-**.NET/SWE:** C# · .NET Core · SQL (MySQL, MSSQL) · NoSQL(MongoDB) · Event-driven architecture · Microservices · CI/CD (GitHub Actions) · REST & GraphQL APIs · JWT/OAuth2.0 · Swagger/Postman · Asynchronous Programming · Entity Framework Core
+**.NET/Backend:** C# · Python · .NET Core · SQL (MySQL, MSSQL) · NoSQL(MongoDB) · Event-driven architecture · Microservices · CI/CD (GitHub Actions) · REST & GraphQL APIs · JWT/OAuth2.0 · Swagger/Postman · Asynchronous Programming · Entity Framework Core · FastAPI · PostgreSQL · Docker · Kubernetes · AWS (EKS, ECR) · Prometheus · Grafana · Data Pipeline
 
 **AI** Python · LLM Foundations & Context Engineering · LangChain/LangGraph · RAG & vector DBs · LLM APIs (Llama, Gemini, OpenAI) · AWS/Docker · Agentic Workflows & Tool Use · Evaluation & Testing · Machine Learning and Deep Learning
 
 ---
 
-##  Featured: .NET / Software Engineering
+##  Featured: Backend Engineering
 
 | Project                                                                           | What it does                                                                       | Stack                      |
 | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | -------------------------- |
+| [Snip](https://github.com/Devika-Rudagi/Snip) | Cloud-native URL shortener on Kubernetes; I built the app and database workload, containerization, EKS deployment and monitoring; load-test latency cut from 2.5 s to 1 s | FastAPI, PostgreSQL, Docker, Kubernetes, Amazon ECR/EKS, Prometheus, Grafana |
 | [Logistics-Orchestrator](https://github.com/Devika-Rudagi/Logistics-Orchestrator) | Event-driven microservices system for high-throughput warehouse tracking           | .NET Core, RabbitMQ, MSSQL |
 | [AI-Powered-Chatbot](https://github.com/Devika-Rudagi/AI-Powered-Chatbot)         | Full-stack chatbot with secure OpenAI API integration and async backend processing | React, .NET Core           |
 
